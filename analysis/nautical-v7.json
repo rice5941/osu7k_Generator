@@ -1,0 +1,346 @@
+{
+  "piano": [
+    {
+      "start_ms": 88423,
+      "anchors_ms_lane_length": [
+        [
+          88423,
+          5,
+          494
+        ],
+        [
+          88753,
+          4,
+          384
+        ],
+        [
+          89082,
+          6,
+          495
+        ],
+        [
+          89412,
+          5,
+          494
+        ]
+      ],
+      "previous": {
+        "heads": 33,
+        "ln": 27,
+        "rows": 14
+      },
+      "current": {
+        "heads": 36,
+        "ln": 19,
+        "rows": 24
+      }
+    },
+    {
+      "start_ms": 156994,
+      "anchors_ms_lane_length": [
+        [
+          156994,
+          5,
+          495
+        ],
+        [
+          157324,
+          4,
+          385
+        ],
+        [
+          157654,
+          6,
+          549
+        ],
+        [
+          157983,
+          5,
+          577
+        ]
+      ],
+      "previous": {
+        "heads": 36,
+        "ln": 31,
+        "rows": 14
+      },
+      "current": {
+        "heads": 36,
+        "ln": 25,
+        "rows": 24
+      }
+    },
+    {
+      "start_ms": 242709,
+      "anchors_ms_lane_length": [
+        [
+          242709,
+          5,
+          494
+        ],
+        [
+          243038,
+          4,
+          385
+        ],
+        [
+          243368,
+          6,
+          549
+        ],
+        [
+          243698,
+          5,
+          494
+        ]
+      ],
+      "previous": {
+        "heads": 34,
+        "ln": 29,
+        "rows": 14
+      },
+      "current": {
+        "heads": 31,
+        "ln": 27,
+        "rows": 24
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "start_ms": 96335,
+      "end_ms": 99852,
+      "rows": 32,
+      "wide": 12,
+      "shields": 10,
+      "triples": [
+        [
+          96665,
+          4
+        ],
+        [
+          96885,
+          5
+        ],
+        [
+          97654,
+          4
+        ],
+        [
+          98533,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 122709,
+      "end_ms": 125016,
+      "rows": 21,
+      "wide": 8,
+      "shields": 10,
+      "triples": [
+        [
+          124467,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 125346,
+      "end_ms": 127324,
+      "rows": 18,
+      "wide": 5,
+      "shields": 8,
+      "triples": [
+        [
+          126555,
+          2
+        ]
+      ]
+    },
+    {
+      "start_ms": 127654,
+      "end_ms": 131610,
+      "rows": 36,
+      "wide": 9,
+      "shields": 14,
+      "triples": [
+        [
+          128423,
+          4
+        ],
+        [
+          129522,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 159632,
+      "end_ms": 163588,
+      "rows": 36,
+      "wide": 15,
+      "shields": 16,
+      "triples": [
+        [
+          159961,
+          4
+        ],
+        [
+          161280,
+          5
+        ]
+      ]
+    },
+    {
+      "start_ms": 250621,
+      "end_ms": 253917,
+      "rows": 30,
+      "wide": 11,
+      "shields": 9,
+      "triples": [
+        [
+          251280,
+          4
+        ],
+        [
+          252819,
+          6
+        ]
+      ]
+    }
+  ],
+  "min_regrip_ms": 41,
+  "locks_147": {
+    "windows": 245,
+    "total_ms": 24888,
+    "simultaneous_starts": 43
+  },
+  "exit_previous": {
+    "heads": 25,
+    "ln": 0,
+    "rows": 12
+  },
+  "exit_current": {
+    "heads": 37,
+    "ln": 24,
+    "rows": 12
+  },
+  "status": "ok",
+  "file_md5": "c12bd596306c837a6886836612d5c421",
+  "artist": "La priere",
+  "title": "Nautical Star",
+  "creator": "Codex",
+  "version": "Crossrhythm",
+  "od": 2.5,
+  "note_count": 6279,
+  "ln_count": 4200,
+  "ln_ratio": 0.6689,
+  "length_s": 264.89,
+  "nps_avg": 23.7042,
+  "nps_peak_1s": 44,
+  "ln_per_s_avg": 15.8556,
+  "ln_per_s_peak_1s": 43,
+  "releases_peak_1s": 43,
+  "actions_peak_1s": 85,
+  "ln_ms_min": 41.0,
+  "ln_ms_p10": 82.0,
+  "ln_ms_median": 124.0,
+  "ln_ms_p90": 330.0,
+  "ln_ms_max": 2418.0,
+  "ln_ms_mean": 180.4079,
+  "hold_concurrency_max": 7,
+  "hold_concurrency_avg": 3.1252,
+  "hold_time_share_ge2": 0.8706,
+  "hold_time_share_ge3": 0.6359,
+  "hold_time_share_ge4": 0.3735,
+  "release_while_holding_share": 0.8017,
+  "release_head_sync_share": 0.51,
+  "release_head_near_share": 0.4326,
+  "release_release_sync_share": 0.6352,
+  "head_during_hold_share": 0.7259,
+  "same_column_regrip_ms_median": 83.0,
+  "ln_dan": 12.0,
+  "ln_dan_label": "Azimuth Dan Mid",
+  "ln_dan_genres": [
+    "General"
+  ],
+  "ln_dan_reference": false,
+  "regular_dan": 11.8,
+  "regular_dan_label": "Azimuth Dan Mid/Low",
+  "primary_family": "ln",
+  "eligible": true,
+  "vibro": false,
+  "prism_overall": 37.44255143836,
+  "prism_ln_overall": 35.3033374313136,
+  "first_15_bars": [
+    {
+      "start_ms": 75236,
+      "end_ms": 95016,
+      "bars": 15,
+      "ln_dan": 11.0,
+      "note_count": 601,
+      "ln_ratio": 0.7022,
+      "nps_avg": 30.5107
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 606,
+      "ln_ratio": 0.764,
+      "nps_avg": 30.8083
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 249302,
+      "bars": 15,
+      "ln_dan": 11.8,
+      "note_count": 605,
+      "ln_ratio": 0.8231,
+      "nps_avg": 30.7138
+    }
+  ],
+  "choruses": [
+    {
+      "start_ms": 75236,
+      "end_ms": 100291,
+      "bars": 19,
+      "ln_dan": 11.4,
+      "note_count": 748,
+      "ln_ratio": 0.6791,
+      "nps_avg": 30.5244
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 606,
+      "ln_ratio": 0.764,
+      "nps_avg": 30.8083
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 254577,
+      "bars": 19,
+      "ln_dan": 12.0,
+      "note_count": 762,
+      "ln_ratio": 0.7953,
+      "nps_avg": 30.513
+    }
+  ],
+  "patterns": {
+    "four_ln_counts": [
+      18,
+      36,
+      124,
+      104,
+      105
+    ],
+    "mixed_4": 0.6821705426356589,
+    "block_ln_swing": 0.440461293092872,
+    "exchange_under_hold_share": 0.3435955910300266
+  }
+}

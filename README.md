@@ -1,1 +1,94 @@
 # osu7k_Generator
+
+7K の LN 譜面を作り、試遊の感想を区間ごとに蓄積する。初回は手作業で曲ごとの譜面を設計した。Transformer の学習はまだ行っていない。
+
+## 1曲目のまとめ
+
+Nautical Star は第8作 [Relay](analysis/Relay.md) を試遊で好評だった基準版として採用。[330譜面の分析から8回の作譜で分かったこと](analysis/Nautical-Star.md) と [区間別の試遊記録](analysis/feedback.csv) を次の曲の比較に使う。Git には譜面と生成コード、分析結果を収録し、音源・OSZ・参考譜面の原本はローカルに置く。
+
+## ボーカル曲の作譜方針
+
+**主旋律とハモりをLNで追い、空いた指で伴奏のリズムを拾う。** [Trinityの試遊評価](analysis/Trinity.md)を受け、今後のボーカル曲では次の順で作譜する。
+
+1. 主旋律のロングトーンに合わせてLNの始点と終点を決める。歌い手が交代しても前の声が残る場合は、別の指で次の声を迎える。
+2. ハモりやコーラスの入りでLNを重ねる。伸び続ける声は保持し、動く声だけ押し替える。声が一緒に切れれば同時に、余韻がずれれば順に離す。
+3. 残った指でドラム、ベース、ピアノなどの特徴的な音を拾う。伴奏が前に出る部分では、その音を配置の中心にする。
+4. 音の少ないA・Bメロでは、歌の重なりと離し方で変化を作る。難易度を調整するときは、歌の長さを保ちながら伴奏の厚みや担当する指を変える。1・4・7列の拘束も使い、同じ形が続くときは別の運指を試す。
+
+声部数やレーンは曲に合わせる。[Trinityの声部別LN](analysis/trinity-voices.csv)は歌い継ぎや和声を検討するための実例として使う。
+
+## 第8作　Nautical Star [Relay]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Relay.osz)　｜　[伴奏の切り替えと連打の記録](analysis/Relay.md)　｜　[作譜スコア](charts/relay.py)　｜　[評価値](analysis/nautical-v8.json)
+
+LN 12.0。歌の途中で入る裏音や語尾に重なるドラムを3連符で拾い、サビの8分を担当する指を交代する。再出力は `python charts/relay.py`、検査は `python charts/check_relay.py`。
+
+## 第7作　Nautical Star [Crossrhythm]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Crossrhythm.osz)　｜　[コンフレと3連の作譜記録](analysis/Crossrhythm.md)　｜　[作譜スコア](charts/crossrhythm.py)　｜　[評価値](analysis/nautical-v7.json)
+
+LN 12.0。各サビのピアノに16分を重ね、3連の頭を長いLNで保持する。再出力は `python charts/crossrhythm.py`、検査は `python charts/check_crossrhythm.py`。
+
+## 第6作　Nautical Star [Counterpoint]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Counterpoint.osz)　｜　[伴奏の採譜と比較](analysis/Counterpoint.md)　｜　[作譜スコア](charts/counterpoint.py)　｜　[評価値](analysis/nautical-v6.json)
+
+LN 12.0。サビの歌の合間にピアノとドラムを前に出し、1番と終盤のドラムを異なる運指にした。再出力は `python charts/counterpoint.py`、検査は `python charts/check_counterpoint.py`。
+
+## 第5作　Nautical Star [Trinity]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Trinity.osz)　｜　[3声の作譜記録](analysis/Trinity.md)　｜　[声部別のLN](analysis/trinity-voices.csv)　｜　[評価値](analysis/nautical-v5.json)
+
+LN 12.0。3回のサビと12分地帯はPolarisの配置を維持し、A・Bメロと静かな間奏で歌と伴奏を分けた。再出力は `python charts/trinity.py`、検査は `python charts/check_trinity.py`。
+
+## 第4作　Nautical Star [Polaris]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Polaris.osz)　｜　[Pengdoll・rukaの分析と作譜記録](analysis/Polaris.md)　｜　[作譜スコア](charts/polaris.py)　｜　[評価値](analysis/nautical-v4.json)
+
+LN 12.0。1サビを強化し、3:05からの12分にガチ押し、シールド、ジャックを採用。ラスサビでは歌の保持と和音の動きを分けた。再出力は `python charts/polaris.py`、検査は `python charts/check_polaris.py`。
+
+## 第3作　Nautical Star [Undertow]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Undertow.osz)　｜　[歌と配置の対応・サビの比較](analysis/Undertow.md)　｜　[作譜スコア](charts/undertow.py)　｜　[評価値](analysis/nautical-v3.json)
+
+LN 12.0。3:06 からの歌を3連主体で組み、3回のサビで押し替えと保持を増やした。再出力は `python charts/undertow.py`、検査は `python charts/check_undertow.py`。前2作は比較用に残してある。
+
+## 第2作　Nautical Star [Crosscurrent]
+
+[音源入り OSZ](Nautical%20Star%207K%20-%20Crosscurrent.osz)　｜　[初作との比較・試遊のポイント](analysis/Crosscurrent.md)　｜　[作譜スコア](charts/crosscurrent.py)
+
+初作と同じ LN 12.0 で、混合和音、重なる階段、フレーズ間の拘束の変化を試す。新版を再出力するには `python charts/crosscurrent.py`、検査するには `python charts/check_nautical.py --v2` を実行する。
+
+## 配置研究
+
+- [7K 配置図鑑](data/patterns/index.html) で、同じ入り方からの4つの離し方と、全330譜面・初作の14分類を見比べられる。実譜面の抜粋を含むためローカル限定。
+- [第2回分析と次の比較案](analysis/patterns/README.md) に実例の曲中時刻、段位別の比較、測定方法を記録した。
+- 初回のコレクション集計後に `python tools/study.py` で再生成する。初作の MD5 を固定しているため、改稿は v1 とは別のファイルにする。
+
+## 第1作　La prière / Nautical Star
+
+[Guiding Light の音源入り OSZ](Nautical%20Star%207K.osz) を osu! で開く。7K、182 BPM、OD 2.5、NakuruTool 推定 LN 12.0。音源とパッケージはローカル限定で Git の追跡対象外。
+
+- [コレクション分析、配置の意図、比較したい区間](analysis/LN_learning.md)
+- [評価値](analysis/nautical-v1.json) と [試遊メモ用 CSV](analysis/feedback.csv)
+- [作譜データと書き出し処理](charts/nautical.py)
+- [NakuruTool を利用する解析 CLI](tools/README.md)
+
+## ローカルで再現する
+
+Windows x64、Python 3.11 以上。解析には NakuruTool の analyze_7k.dll を利用する。DB と曲ファイルを読み取り、集計は data/LN_learning に保存する。元の osu! と NakuruTool のフォルダには書き込まない。
+
+```powershell
+python tools/test_ln_analyze.py
+python tools/ln_analyze.py collection
+python tools/ln_analyze.py map (Get-ChildItem songs/*.osu).FullName
+```
+
+再出力には songs/Nautical Star.mp3 が必要。次の操作は同名の .osu、.osz と評価 JSON を更新する。エディタで直接編集した場合は上書き前に別名で保存する。
+
+```powershell
+python charts/nautical.py
+python charts/check_nautical.py
+```
+
+スコアの小節番号は0始まり。phrase は1小節を4つの拍で指定し、voice で歌の入りや伸びを優先する。各拍の数字は左から1〜7列、スラッシュは32分への分割。配置を修正したら再出力し、全列の重なりと段位を再検査する。

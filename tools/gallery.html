@@ -1,0 +1,74 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7K 配置図鑑 • LN_learning</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1420;color:#eef2f9;font:15px/1.6 "Yu Gothic UI",sans-serif}main{max-width:1140px;margin:auto;padding:28px 26px 54px}
+h1{margin:0;font-size:30px}h2{font-size:20px;margin:0 0 6px}p{margin:6px 0 14px}small,p,footer{color:#aebed3}small{font-size:13px}header,.flex{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+button,input,select{color:#edf3ff;border:1px solid #38516a;background:#172334;padding:9px 11px;border-radius:8px;font:inherit;max-width:100%}button{cursor:pointer}button:hover,button.active{background:#a1eddd;color:#102336}nav{margin:20px 0}nav button{margin:0 6px 8px 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}article{min-width:0;border-radius:13px;border:1px solid #304052;background:#141f30;padding:15px}b{color:#96e6d5}em{font-style:normal;color:#ffcb78}svg{display:block;margin:8px auto;width:100%;max-width:290px}
+.meta{font-size:13px;overflow-wrap:anywhere}footer{font-size:13px;margin-top:14px}#browse{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px}#browse[hidden]{display:none}.controls>*{width:100%;margin-bottom:10px}label{display:block;color:#aebed3;font-size:13px}#list{font-size:14px}#list option{padding:7px 0}a{color:#98dcff}
+@media(max-width:860px){.grid,#browse{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-column:1/-1}main{padding:18px 12px}#list{height:150px}}
+@media(max-width:520px){.grid,#browse{grid-template-columns:1fr}}
+</style>
+<main><header><div><small>LN_learning　 /　 330 MAPS　 +　 NAUTICAL STAR v1</small><h1>7K 配置図鑑</h1></div><div><b>━ LN</b>　<em>● 短押し</em>　白線は LN 終端</div></header>
+<nav><button id="home" class="active">同じ階段、4つの離し方</button><button id="search">全譜面を探す</button></nav>
+<section id="intro"><h2>2 → 3 → 4 → 5 を押した後、何が変わるか</h2><p>4つとも実譜面の抜粋です。注目する4本を明るく表示しています。点線から下へ読み、列を押し始める順番と白線の並びを見比べてください。</p><div class="grid" id="samples"></div></section>
+<section id="browse" hidden><div class="controls"><label for="kind">動き</label><select id="kind"></select><p id="desc"></p><label for="group">LN 推定段位</label><select id="group"><option value="">全段位</option><option>10th</option><option>Gamma</option><option>Azimuth</option><option>Zenith</option></select><input id="query" aria-label="譜面の検索" placeholder="曲名・差分・作者・MD5"><small id="count"></small><select id="list" aria-label="譜面選択" size="9"></select><button id="next">別の出現箇所を見る</button></div>
+<article id="map"></article><article id="mine"></article></section>
+<footer>上から下へ時間が進みます。左端は点線からの相対時間（ms）。図の範囲外まで伸びる LN は途中で切れます。出現件数は重なる窓を含み、1譜面につき最大2箇所を表示します。左右は元のままです。</footer></main>
+<script>
+const [maps,labels,examples]=/*DATA*/;
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function diagram([t,ns],focus){
+ let s='<svg viewBox="0 0 226 439" role="img" aria-label="7列の配置。上から下へ時間が進む"><defs></defs>';
+ const y=t=>120+t*.28;
+ for(let c=0;c<7;c++){
+  s+='<rect y="20" x="'+(40+c*26)+'" width="25" height="414" fill="'+(c===3?'#2a344b':c%2?'#1b293d':'#101a2b')+'"/><text font-size="11" y="13" x="'+(49+c*26)+'" fill="#aec1d8">'+(c+1)+'</text>'
+ }
+ for(let j=-200;j<=1000;j+=200)s+='<text font-size="10" y="'+(y(j)+4)+'" x="1" fill="#acbdd4">'+(j>0?'+':'')+j+'</text><path d="M36 '+y(j)+'h186" stroke="'+(j?'#344560':'#fcd89e')+'" stroke-dasharray="3 3"/>';
+ let target=focus?ns.filter(n=>n[0]>=0).slice(0,4):[];
+ for(const n of ns){let [a,d,c]=n;
+  let x=44+26*c,b=Math.max(20,y(a)),e=Math.min(434,y(a+d));
+  if(focus&&!target.includes(n))s+='<g opacity=".33">';else s+='<g>';
+  if(!d){s+='<circle cx="'+(x+8)+'" cy="'+b+'" r="5" fill="#ffcb78"/></g>';continue}
+  s+='<rect x="'+x+'" y="'+b+'" width="16" height="'+Math.max(1,e-b)+'" rx="2" fill="#378e89"/>';
+  if(y(a)>=20)s+='<path d="M'+x+' '+b+'h16" stroke="#9bf4d9" stroke-width="5"/>';
+  if(y(a+d)<=434)s+='<path d="M'+x+' '+e+'h16" stroke="white" stroke-width="2"/>';
+  s+='</g>'
+ }
+ return s+'</svg>'
+}
+function card(i,clip,name,note,focus=false){
+ let [title,diff,author,dan]=maps[i],t=clip[0];
+ return '<h2>'+esc(name)+'</h2><small>'+esc(note)+'</small>'+diagram(clip,focus)+'<b>'+Math.floor(t/60000)+':'+(t%60000/1000).toFixed(3).padStart(6,'0')+'</b><div class="meta">'+esc(title)+(diff?' ['+esc(diff)+']':'')+'<br>'+esc(author)+'<br>'+esc(dan)+'</div>'
+}
+for(let [key,name,note] of [['separate','1本ずつ','押すたび前の列を離す'],['legato','重ねて送る','4本とも約4音分伸ばす'],['together','まとめて離す','4本の終端をそろえる'],['other','2本ずつ離す','2・4列の後に3・5列']]){
+ let [i,c]=examples[key];$('samples').innerHTML+='<article>'+card(i,c,name,note,true)+'</article>'
+}
+let alt=0;
+function refresh(){
+ let k=$('kind').value;
+ for(let [id,i] of [['map',Number($('list').value)],['mine',maps.length-1]]){
+  let a=maps[i][4][k];
+  if(id==='map'&&!$('list').value){$(id).textContent='該当する譜面がありません';continue}
+  let title=id==='map'?'参考譜面':'Nautical Star v1';
+  $(id).innerHTML=a?card(i,a[1][alt%a[1].length],title,a[0]+'件　抜粋 '+(1+alt%a[1].length)+' / '+a[1].length):'<h2>'+title+'</h2><p>この条件の該当箇所は0件です。</p>'
+ }
+}
+function filter(){
+ let k=$('kind').value,g=$('group').value,q=$('query').value.toLowerCase(),list=$('list'),old=list.value;
+ $('desc').textContent=labels[k][1];list.replaceChildren();
+ maps.slice(0,-1).forEach(([t,v,a,d,o,hash],i)=>{
+  if(o[k]&&d.startsWith(g)&&[t,v,a,hash].join(' ').toLowerCase().includes(q))list.add(new Option(t+' ['+v+']',i))
+ });
+ if([...list.options].some(o=>o.value===old))list.value=old;else list.selectedIndex=0;
+ $('count').textContent=list.options.length+' / 330 譜面';alt=0;refresh()
+}
+for(let [k,v] of Object.entries(labels))$('kind').add(new Option(v[0],k))
+for(let id of ['home','search'])$(id).onclick=()=>{
+ $('intro').hidden=id!=='home';$('browse').hidden=id==='home';
+ for(let b of ['home','search'])$(b).classList.toggle('active',b===id)
+};
+for(let id of ['group','kind','query'])$(id).oninput=filter;
+$('list').onchange=()=>{alt=0;refresh()};$('next').onclick=()=>{alt++;refresh()};filter()
+</script></html>

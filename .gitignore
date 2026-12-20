@@ -1,0 +1,8 @@
+.venv/
+.scratch/
+data/
+__pycache__/
+*.mp3
+*.osz
+bin/
+obj/

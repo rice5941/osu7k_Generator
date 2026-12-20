@@ -1,0 +1,225 @@
+{
+  "replies": [
+    {
+      "start_ms": 98313,
+      "last_attack_ms": 99632,
+      "rows": 13,
+      "wide": 6,
+      "shields": 4,
+      "triples": [
+        [
+          98533,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 131280,
+      "last_attack_ms": 131830,
+      "rows": 6,
+      "wide": 1,
+      "shields": 3,
+      "triples": [
+        [
+          131390,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 161610,
+      "last_attack_ms": 162928,
+      "rows": 13,
+      "wide": 7,
+      "shields": 5,
+      "triples": [
+        [
+          161830,
+          4
+        ],
+        [
+          162159,
+          6
+        ]
+      ]
+    },
+    {
+      "start_ms": 252599,
+      "last_attack_ms": 253917,
+      "rows": 13,
+      "wide": 7,
+      "shields": 4,
+      "triples": [
+        [
+          252599,
+          6
+        ],
+        [
+          253038,
+          7
+        ]
+      ]
+    }
+  ],
+  "chordjack": [
+    "136",
+    "146",
+    "245",
+    "257",
+    "357",
+    "346"
+  ],
+  "shared_keys": [
+    2,
+    1,
+    2,
+    2,
+    1
+  ],
+  "eighth_runs": [
+    {
+      "start_ms": 75236,
+      "end_ms": 100291,
+      "lane1_previous": 33,
+      "lane1_current": 4,
+      "any_lane_current": 5
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "lane1_previous": 23,
+      "lane1_current": 4,
+      "any_lane_current": 5
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 254577,
+      "lane1_previous": 35,
+      "lane1_current": 4,
+      "any_lane_current": 5
+    }
+  ],
+  "min_regrip_ms": 41,
+  "locks_147": {
+    "windows": 250,
+    "total_ms": 24395,
+    "simultaneous_starts": 34
+  },
+  "status": "ok",
+  "file_md5": "01d8627e68a9c69ecd20991901522b3f",
+  "artist": "La priere",
+  "title": "Nautical Star",
+  "creator": "Codex",
+  "version": "Relay",
+  "od": 2.5,
+  "note_count": 6202,
+  "ln_count": 4207,
+  "ln_ratio": 0.6783,
+  "length_s": 264.89,
+  "nps_avg": 23.4135,
+  "nps_peak_1s": 44,
+  "ln_per_s_avg": 15.8821,
+  "ln_per_s_peak_1s": 43,
+  "releases_peak_1s": 43,
+  "actions_peak_1s": 85,
+  "ln_ms_min": 41.0,
+  "ln_ms_p10": 82.0,
+  "ln_ms_median": 124.0,
+  "ln_ms_p90": 330.0,
+  "ln_ms_max": 2418.0,
+  "ln_ms_mean": 181.9237,
+  "hold_concurrency_max": 7,
+  "hold_concurrency_avg": 3.1648,
+  "hold_time_share_ge2": 0.8741,
+  "hold_time_share_ge3": 0.6432,
+  "hold_time_share_ge4": 0.3876,
+  "release_while_holding_share": 0.802,
+  "release_head_sync_share": 0.5108,
+  "release_head_near_share": 0.4255,
+  "release_release_sync_share": 0.6299,
+  "head_during_hold_share": 0.7222,
+  "same_column_regrip_ms_median": 83.0,
+  "ln_dan": 12.0,
+  "ln_dan_label": "Azimuth Dan Mid",
+  "ln_dan_genres": [
+    "General"
+  ],
+  "ln_dan_reference": false,
+  "regular_dan": 11.8,
+  "regular_dan_label": "Azimuth Dan Mid/Low",
+  "primary_family": "ln",
+  "eligible": true,
+  "vibro": false,
+  "prism_overall": 37.15812489189818,
+  "prism_ln_overall": 34.922875534195995,
+  "first_15_bars": [
+    {
+      "start_ms": 75236,
+      "end_ms": 95016,
+      "bars": 15,
+      "ln_dan": 11.0,
+      "note_count": 589,
+      "ln_ratio": 0.7097,
+      "nps_avg": 29.9015
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.4,
+      "note_count": 587,
+      "ln_ratio": 0.8024,
+      "nps_avg": 29.9261
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 249302,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 581,
+      "ln_ratio": 0.8382,
+      "nps_avg": 29.4954
+    }
+  ],
+  "choruses": [
+    {
+      "start_ms": 75236,
+      "end_ms": 100291,
+      "bars": 19,
+      "ln_dan": 11.2,
+      "note_count": 733,
+      "ln_ratio": 0.6889,
+      "nps_avg": 29.8453
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.4,
+      "note_count": 587,
+      "ln_ratio": 0.8024,
+      "nps_avg": 29.9261
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 254577,
+      "bars": 19,
+      "ln_dan": 12.0,
+      "note_count": 741,
+      "ln_ratio": 0.8151,
+      "nps_avg": 29.672
+    }
+  ],
+  "patterns": {
+    "four_ln_counts": [
+      17,
+      30,
+      112,
+      104,
+      101
+    ],
+    "mixed_4": 0.6758241758241759,
+    "block_ln_swing": 0.453781512605042,
+    "exchange_under_hold_share": 0.3522130532633158
+  }
+}

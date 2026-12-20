@@ -1,0 +1,239 @@
+{
+  "min_regrip_ms": 41,
+  "locks_147": {
+    "windows": 251,
+    "total_ms": 25314,
+    "simultaneous_starts": 50
+  },
+  "syllable_widths": [
+    6,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "piano_ms": [
+    89082,
+    157654,
+    243368
+  ],
+  "piano_keys": [
+    6,
+    4,
+    2,
+    4,
+    2,
+    4
+  ],
+  "chorus_vocal_holds": 103,
+  "contrast": {
+    "Trinity": [
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 272,
+          "rows": 109,
+          "rows_per_beat": 4.037
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 153,
+          "rows": 59,
+          "rows_per_beat": 3.688
+        }
+      },
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 287,
+          "rows": 109,
+          "rows_per_beat": 4.037
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 174,
+          "rows": 64,
+          "rows_per_beat": 4.0
+        }
+      },
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 270,
+          "rows": 118,
+          "rows_per_beat": 4.37
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 157,
+          "rows": 61,
+          "rows_per_beat": 3.812
+        }
+      }
+    ],
+    "Counterpoint": [
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 261,
+          "rows": 102,
+          "rows_per_beat": 3.778
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 166,
+          "rows": 64,
+          "rows_per_beat": 4.0
+        }
+      },
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 279,
+          "rows": 102,
+          "rows_per_beat": 3.778
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 170,
+          "rows": 72,
+          "rows_per_beat": 4.5
+        }
+      },
+      {
+        "sung": {
+          "beats": 27,
+          "heads": 266,
+          "rows": 98,
+          "rows_per_beat": 3.63
+        },
+        "answer": {
+          "beats": 16,
+          "heads": 163,
+          "rows": 70,
+          "rows_per_beat": 4.375
+        }
+      }
+    ]
+  },
+  "status": "ok",
+  "file_md5": "1488c19b862de171eced33c52ff8d1fb",
+  "artist": "La priere",
+  "title": "Nautical Star",
+  "creator": "Codex",
+  "version": "Counterpoint",
+  "od": 2.5,
+  "note_count": 6260,
+  "ln_count": 4233,
+  "ln_ratio": 0.6762,
+  "length_s": 264.89,
+  "nps_avg": 23.6325,
+  "nps_peak_1s": 44,
+  "ln_per_s_avg": 15.9802,
+  "ln_per_s_peak_1s": 43,
+  "releases_peak_1s": 43,
+  "actions_peak_1s": 85,
+  "ln_ms_min": 41.0,
+  "ln_ms_p10": 82.0,
+  "ln_ms_median": 124.0,
+  "ln_ms_p90": 330.0,
+  "ln_ms_max": 2418.0,
+  "ln_ms_mean": 177.8866,
+  "hold_concurrency_max": 7,
+  "hold_concurrency_avg": 3.1268,
+  "hold_time_share_ge2": 0.8659,
+  "hold_time_share_ge3": 0.633,
+  "hold_time_share_ge4": 0.3729,
+  "release_while_holding_share": 0.7959,
+  "release_head_sync_share": 0.4973,
+  "release_head_near_share": 0.442,
+  "release_release_sync_share": 0.6593,
+  "head_during_hold_share": 0.7142,
+  "same_column_regrip_ms_median": 83.0,
+  "ln_dan": 12.0,
+  "ln_dan_label": "Azimuth Dan Mid",
+  "ln_dan_genres": [
+    "General"
+  ],
+  "ln_dan_reference": false,
+  "regular_dan": 11.8,
+  "regular_dan_label": "Azimuth Dan Mid/Low",
+  "primary_family": "ln",
+  "eligible": true,
+  "vibro": false,
+  "prism_overall": 37.397712487659135,
+  "prism_ln_overall": 35.0363578175713,
+  "first_15_bars": [
+    {
+      "start_ms": 75236,
+      "end_ms": 95016,
+      "bars": 15,
+      "ln_dan": 11.0,
+      "note_count": 601,
+      "ln_ratio": 0.7205,
+      "nps_avg": 30.5107
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 614,
+      "ln_ratio": 0.8013,
+      "nps_avg": 31.3026
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 249302,
+      "bars": 15,
+      "ln_dan": 11.8,
+      "note_count": 612,
+      "ln_ratio": 0.8219,
+      "nps_avg": 31.0691
+    }
+  ],
+  "choruses": [
+    {
+      "start_ms": 75236,
+      "end_ms": 100291,
+      "bars": 19,
+      "ln_dan": 11.2,
+      "note_count": 746,
+      "ln_ratio": 0.6997,
+      "nps_avg": 30.3746
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 614,
+      "ln_ratio": 0.8013,
+      "nps_avg": 31.3026
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 254577,
+      "bars": 19,
+      "ln_dan": 12.0,
+      "note_count": 766,
+      "ln_ratio": 0.7963,
+      "nps_avg": 30.6731
+    }
+  ],
+  "patterns": {
+    "four_ln_counts": [
+      19,
+      31,
+      120,
+      105,
+      116
+    ],
+    "mixed_4": 0.6547314578005116,
+    "block_ln_swing": 0.48401074432741903,
+    "exchange_under_hold_share": 0.3397832817337461
+  }
+}

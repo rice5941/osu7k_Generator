@@ -1,0 +1,230 @@
+{
+  "min_regrip_ms": 41,
+  "bridge_beats": {
+    "3": 62,
+    "6": 3
+  },
+  "bridge_pairs": {
+    "tap_pair": 29,
+    "shield": 58
+  },
+  "bridge_chord_sizes": {
+    "4": 41,
+    "3": 66,
+    "2": 66,
+    "5": 12,
+    "6": 2,
+    "1": 17
+  },
+  "bridge_triples": [
+    [
+      187654,
+      4,
+      "LN"
+    ],
+    [
+      188972,
+      5,
+      "LN"
+    ],
+    [
+      191280,
+      4,
+      "LN"
+    ],
+    [
+      191939,
+      4,
+      "tap"
+    ],
+    [
+      197214,
+      4,
+      "LN"
+    ],
+    [
+      198203,
+      4,
+      "tap"
+    ],
+    [
+      200511,
+      4,
+      "LN"
+    ]
+  ],
+  "voice_entries": 147,
+  "status": "ok",
+  "file_md5": "9ab5f28d8072b92312ca5f17e22a25db",
+  "artist": "La priere",
+  "title": "Nautical Star",
+  "creator": "Codex",
+  "version": "Polaris",
+  "od": 2.5,
+  "note_count": 6412,
+  "ln_count": 4196,
+  "ln_ratio": 0.6544,
+  "length_s": 264.89,
+  "nps_avg": 24.2063,
+  "nps_peak_1s": 44,
+  "ln_per_s_avg": 15.8405,
+  "ln_per_s_peak_1s": 43,
+  "releases_peak_1s": 43,
+  "actions_peak_1s": 85,
+  "ln_ms_min": 41.0,
+  "ln_ms_p10": 82.0,
+  "ln_ms_median": 123.0,
+  "ln_ms_p90": 288.0,
+  "ln_ms_max": 3627.0,
+  "ln_ms_mean": 167.6828,
+  "hold_concurrency_max": 7,
+  "hold_concurrency_avg": 2.9728,
+  "hold_time_share_ge2": 0.8249,
+  "hold_time_share_ge3": 0.5704,
+  "hold_time_share_ge4": 0.3406,
+  "release_while_holding_share": 0.7836,
+  "release_head_sync_share": 0.5338,
+  "release_head_near_share": 0.4173,
+  "release_release_sync_share": 0.6349,
+  "head_during_hold_share": 0.6968,
+  "same_column_regrip_ms_median": 83.0,
+  "ln_dan": 12.0,
+  "ln_dan_label": "Azimuth Dan Mid",
+  "ln_dan_genres": [
+    "General"
+  ],
+  "ln_dan_reference": false,
+  "regular_dan": 11.8,
+  "regular_dan_label": "Azimuth Dan Mid/Low",
+  "primary_family": "ln",
+  "eligible": true,
+  "vibro": false,
+  "prism_overall": 37.33683701027678,
+  "prism_ln_overall": 34.74404912096571,
+  "first_15_bars": [
+    {
+      "start_ms": 75236,
+      "end_ms": 95016,
+      "bars": 15,
+      "ln_dan": 11.0,
+      "note_count": 597,
+      "ln_ratio": 0.6834,
+      "nps_avg": 30.3076
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 633,
+      "ln_ratio": 0.7741,
+      "nps_avg": 32.2712
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 249302,
+      "bars": 15,
+      "ln_dan": 11.8,
+      "note_count": 608,
+      "ln_ratio": 0.7944,
+      "nps_avg": 30.8661
+    }
+  ],
+  "choruses": [
+    {
+      "start_ms": 75236,
+      "end_ms": 100291,
+      "bars": 19,
+      "ln_dan": 11.4,
+      "note_count": 745,
+      "ln_ratio": 0.6671,
+      "nps_avg": 30.3339
+    },
+    {
+      "start_ms": 143808,
+      "end_ms": 163588,
+      "bars": 15,
+      "ln_dan": 11.6,
+      "note_count": 633,
+      "ln_ratio": 0.7741,
+      "nps_avg": 32.2712
+    },
+    {
+      "start_ms": 229522,
+      "end_ms": 254577,
+      "bars": 19,
+      "ln_dan": 12.0,
+      "note_count": 776,
+      "ln_ratio": 0.7951,
+      "nps_avg": 31.0736
+    }
+  ],
+  "patterns": {
+    "four_ln_counts": [
+      33,
+      47,
+      122,
+      75,
+      135
+    ],
+    "mixed_4": 0.5922330097087378,
+    "block_ln_swing": 0.5866470059543871,
+    "exchange_under_hold_share": 0.3670982482863671
+  },
+  "chordstream": {
+    "Undertow": {
+      "whole": {
+        "qualifying_anchors": 65,
+        "total_anchors": 118,
+        "qualifying_per_min": 14.71392729810794,
+        "run_row_share": 0.17019695280564845,
+        "run_mean_chord_size": 2.1899563318777293,
+        "run_tap_share": 0.2731804586241276,
+        "outer_anchor_share": 0.5692307692307692,
+        "median_anchor_ms": 989.0,
+        "other_ln_held_share": 0.47692307692307695
+      },
+      "final": {
+        "qualifying_anchors": 6,
+        "total_anchors": 6,
+        "qualifying_per_min": 14.416146083613647,
+        "run_row_share": 0.19076923076923077,
+        "run_mean_chord_size": 2.3225806451612905,
+        "run_tap_share": 0.2222222222222222,
+        "outer_anchor_share": 0.6666666666666666,
+        "median_anchor_ms": 989.0,
+        "other_ln_held_share": 0.5
+      },
+      "final_holds_ge_1s": 1,
+      "final_all_hold_seconds": 84.093,
+      "final_long_hold_seconds": 5.604
+    },
+    "Polaris": {
+      "whole": {
+        "qualifying_anchors": 97,
+        "total_anchors": 160,
+        "qualifying_per_min": 21.957706891022617,
+        "run_row_share": 0.22784810126582278,
+        "run_mean_chord_size": 2.276143790849673,
+        "run_tap_share": 0.2814070351758794,
+        "outer_anchor_share": 0.4948453608247423,
+        "median_anchor_ms": 742.0,
+        "other_ln_held_share": 0.5463917525773195
+      },
+      "final": {
+        "qualifying_anchors": 22,
+        "total_anchors": 23,
+        "qualifying_per_min": 52.770448548812666,
+        "run_row_share": 0.4,
+        "run_mean_chord_size": 2.3076923076923075,
+        "run_tap_share": 0.36333333333333334,
+        "outer_anchor_share": 0.5,
+        "median_anchor_ms": 741.0,
+        "other_ln_held_share": 0.7272727272727273
+      },
+      "final_holds_ge_1s": 3,
+      "final_all_hold_seconds": 94.759,
+      "final_long_hold_seconds": 17.995
+    }
+  }
+}
