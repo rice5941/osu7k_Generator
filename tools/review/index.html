@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7K Review</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="difficulty.js"></script><script defer src="app.js"></script></head>
+<body>
+<header>
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M3 13v6m6-11v15m7-20v26m7-21v15m6-10v6"/></svg>7K <span>Review</span></div>
+  <select id="maps" aria-label="譜面"></select>
+  <button id="prefs" data-icon="settings">表示・音声設定</button>
+</header>
+<main>
+<section class="stage">
+ <div class="stageHead"><span><i></i> 7K MANIA</span><button class="plain" id="expand" data-icon="expand" title="レーンを拡大 / 戻す (F)" aria-label="拡大"></button></div>
+ <div id="field"><canvas id="lanes"></canvas></div>
+ <div class="stageFoot"><span id="skinName"></span><span id="scrollLabel"></span></div>
+</section>
+<div class="desk">
+ <div class="overview">
+  <div class="track"><div><h1 id="title">読み込み中…</h1><div id="artist"></div></div><div id="stats"></div></div>
+  <div id="waveBox"><canvas id="wave" title="クリックでシーク・ドラッグで範囲を選択"></canvas></div>
+  <section id="difficulty" aria-label="小節ごとの難易度">
+   <div class="row">
+    <select id="metric" aria-label="難易度グラフの指標">
+     <option value="ln">1小節 · PRISM LN</option>
+     <option value="overall">1小節 · PRISM 総合</option>
+     <option value="dan">8小節 · LN段位</option>
+    </select>
+    <span id="barValue" class="sub">推定中…</span>
+    <span id="fullDan"></span>
+    <button class="plain" id="measures" disabled>小節一覧 ↗</button>
+   </div>
+   <div id="barBox"><canvas id="histogram" aria-label="小節をクリックして移動"></canvas><div id="barTip" hidden></div></div>
+  </section>
+  <div class="guide"><span>波形をドラッグで区間選択　グラフの橙色は最高値</span><span><kbd>←</kbd> <kbd>→</kbd> 1拍移動</span></div>
+ </div>
+ <section class="editor">
+  <div class="row"><h2 id="composer">区間コメント</h2><button class="plain" id="clear">リセット</button></div>
+  <div class="bounds">
+   <div class="stamp"><button id="in" title="現在位置を開始に設定">開始 <kbd>I</kbd></button><input aria-label="開始時刻" id="start" value="0:00.000"></div>
+   <span class="dash">–</span>
+   <div class="stamp"><button id="out" title="現在位置を終了に設定">終了 <kbd>O</kbd></button><input aria-label="終了時刻" id="end" value="0:00.000"></div>
+   <button id="loop" data-icon="loop" aria-pressed="false" title="区間をループ再生 (L)">ループ</button>
+  </div>
+  <textarea id="text" maxlength="4000" rows="2" placeholder="気になった配置や修正案を入力…" aria-label="コメント"></textarea>
+  <div class="row"><span class="sub" id="hint">I と O で現在位置を指定</span><button class="primary" id="save" data-icon="plus">コメントを保存</button></div>
+ </section>
+ <section class="history"><div class="row"><h2>コメント一覧 <span id="count">0</span></h2><button class="plain" id="export" data-icon="download">書き出し</button></div>
+ <div id="list"></div></section>
+</div>
+</main>
+<footer>
+ <div class="controls">
+  <button id="prev" class="plain" data-icon="prev" title="前のブックマーク" aria-label="前へ"></button>
+  <button id="play" data-icon="play" title="再生 / 一時停止 (Space)" aria-label="再生"></button>
+  <button id="next" class="plain" data-icon="next" title="次のブックマーク" aria-label="次へ"></button>
+ </div>
+ <div class="transport"><strong id="now">0:00.000</strong><input type="range" id="seek" min="0" max="1" step="1" value="0" aria-label="シーク"><span id="duration">0:00</span></div>
+ <select id="rate" aria-label="再生速度"><option>0.25×</option><option>0.5×</option><option>0.75×</option><option>0.9×</option><option selected>1.0×</option><option>1.25×</option><option>1.5×</option></select>
+ <div class="volume"><button class="plain" id="mute" data-icon="volume" title="ミュート" aria-label="ミュート"></button><input type="range" id="volume" min="0" max="100" value="65" aria-label="音量"></div>
+</footer>
+<dialog id="barDialog" aria-labelledby="barTitle">
+ <div class="row"><h2 id="barTitle">小節ごとの難易度</h2><button id="barClose" class="plain" data-icon="close" aria-label="閉じる"></button></div>
+ <p class="sub">PRISM は各小節で始まるノーツを評価し、前から続くLNは「持越」に数えます。LN段位はその小節から始まる8小節の推定値です。残りが8小節未満の場合や推定できない箇所は「—」で表示します。</p>
+ <div class="row"><span class="sub" id="barSummary"></span><select id="barOrder" aria-label="小節の並び順">
+ <option value="time">小節順</option><option value="ln">PRISM LN が高い順</option><option value="overall">PRISM 総合が高い順</option><option value="dan">8小節 LN段位が高い順</option></select></div>
+ <div id="barScroll">
+ <table><thead><tr><th>小節</th><th>開始時刻</th><th>PRISM LN</th><th>総合</th><th>8小節 LN段位</th><th>LN / 全打鍵</th><th>持越</th><th>区間</th></tr></thead>
+ <tbody id="barRows"></tbody></table>
+ </div>
+</dialog>
+<dialog id="config">
+ <div class="row"><h2>表示・音声設定</h2><button id="close" class="plain" data-icon="close" aria-label="閉じる"></button></div>
+ <label>7K スキン<select id="skins"></select></label>
+ <div id="status" class="sub"></div>
+ <label>ヒットサウンド<input type="checkbox" id="hits" checked></label>
+ <label>打鍵音量 <input id="hitVolume" type="range" min="0" max="200" value="100"><output for="hitVolume" id="hitLevel">100%</output></label>
+ <label>スクロール速度<input id="speed" type="number" min="1" max="50" step="1"></label>
+ <label>譜面の変速を反映する（SV・BPM）<input type="checkbox" id="sv" checked></label>
+ <label>判定位置の時間補正 (ms)<input type="number" id="offset" min="-500" max="500"></label>
+ <label>レーンカバー<input type="checkbox" id="cover" checked></label>
+ <label>打鍵位置の発光<input type="checkbox" id="glow" checked></label>
+ <label>拍ガイド<input type="checkbox" id="grid"></label>
+ <p class="sub">Space　再生・停止　 /　F　拡大　 /　L　ループ<br>← →　1拍　 /　Shift + ← →　1小節　 /　Alt + ← →　16分<br>I　開始　 /　O　終了　 /　Ctrl + Enter　保存</p>
+ <button id="resetPrefs">osu! の設定に戻す</button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

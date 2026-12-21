@@ -1,0 +1,231 @@
+{
+  "status": "ok",
+  "file_md5": "c5bdb71e81b32802f71e7007748ac9f3",
+  "artist": "Aitsuki Nakuru",
+  "title": "Predatory",
+  "creator": "Codex",
+  "version": "Refraction",
+  "od": 2.5,
+  "note_count": 4703,
+  "ln_count": 3362,
+  "ln_ratio": 0.7149,
+  "length_s": 176.959,
+  "nps_avg": 26.5768,
+  "nps_peak_1s": 38,
+  "ln_per_s_avg": 18.9988,
+  "ln_per_s_peak_1s": 37,
+  "releases_peak_1s": 35,
+  "actions_peak_1s": 70,
+  "ln_ms_min": 54.0,
+  "ln_ms_p10": 81.0,
+  "ln_ms_median": 122.0,
+  "ln_ms_p90": 325.0,
+  "ln_ms_max": 1784.0,
+  "ln_ms_mean": 181.0863,
+  "hold_concurrency_max": 7,
+  "hold_concurrency_avg": 3.5494,
+  "hold_time_share_ge2": 0.9421,
+  "hold_time_share_ge3": 0.7855,
+  "hold_time_share_ge4": 0.5037,
+  "release_while_holding_share": 0.9289,
+  "release_head_sync_share": 0.4316,
+  "release_head_near_share": 0.5131,
+  "release_release_sync_share": 0.5009,
+  "head_during_hold_share": 0.8782,
+  "same_column_regrip_ms_median": 81.0,
+  "ln_dan": 12.0,
+  "ln_dan_label": "Azimuth Dan Mid",
+  "ln_dan_genres": [
+    "General"
+  ],
+  "ln_dan_reference": false,
+  "regular_dan": 11.8,
+  "regular_dan_label": "Azimuth Dan Mid/Low",
+  "primary_family": "ln",
+  "eligible": true,
+  "vibro": false,
+  "prism_overall": 39.70425792200854,
+  "prism_ln_overall": 36.66003590561074,
+  "source_md5": "59beef16f73dac32b93123c1dddfb0c2",
+  "min_regrip_ms": 40,
+  "max_eighth_run": 5,
+  "afterimage": {
+    "verse_attacks": 198,
+    "verse_eighths": 124,
+    "mean_span": 2.667,
+    "missed_sixteenths": [
+      122957,
+      123119,
+      123606,
+      124579,
+      124741,
+      125390,
+      125552,
+      127173,
+      128309,
+      128795,
+      132200,
+      133660,
+      136984
+    ],
+    "drop": {
+      "start_ms": 91579,
+      "end_ms": 101957,
+      "notes": 342,
+      "ln_count": 204,
+      "ln_dan": 10.2,
+      "prism_ln": 33.8571,
+      "prism": 35.2171
+    },
+    "extension": {
+      "start_ms": 159038,
+      "end_ms": 169417,
+      "notes": 301,
+      "ln_count": 237,
+      "ln_dan": 10.4,
+      "prism_ln": 36.985,
+      "prism": 38.6331
+    },
+    "hook": {
+      "start_ms": 65633,
+      "end_ms": 86390,
+      "notes": 617,
+      "ln_count": 458,
+      "ln_dan": 11.2,
+      "prism_ln": 35.0704,
+      "prism": 37.1534
+    },
+    "last_hook": {
+      "start_ms": 138282,
+      "end_ms": 159038,
+      "notes": 590,
+      "ln_count": 470,
+      "ln_dan": 11.4,
+      "prism_ln": 36.6275,
+      "prism": 39.0894
+    },
+    "bridge": {
+      "start_ms": 122714,
+      "end_ms": 136984,
+      "notes": 358,
+      "ln_count": 227,
+      "ln_dan": 9.6,
+      "prism_ln": 36.1891,
+      "prism": 37.6744
+    }
+  },
+  "refraction": {
+    "verse_attacks": 132,
+    "verse_eighths": 124,
+    "mean_span": 4.22,
+    "missed_sixteenths": [],
+    "drop": {
+      "start_ms": 91579,
+      "end_ms": 101957,
+      "notes": 347,
+      "ln_count": 303,
+      "ln_dan": 11.2,
+      "prism_ln": 37.887,
+      "prism": 40.3731
+    },
+    "extension": {
+      "start_ms": 159038,
+      "end_ms": 169417,
+      "notes": 310,
+      "ln_count": 271,
+      "ln_dan": 10.6,
+      "prism_ln": 37.7927,
+      "prism": 40.0042
+    },
+    "hook": {
+      "start_ms": 65633,
+      "end_ms": 86390,
+      "notes": 615,
+      "ln_count": 455,
+      "ln_dan": 11.2,
+      "prism_ln": 34.9571,
+      "prism": 36.9577
+    },
+    "last_hook": {
+      "start_ms": 138282,
+      "end_ms": 159038,
+      "notes": 590,
+      "ln_count": 470,
+      "ln_dan": 11.4,
+      "prism_ln": 36.6275,
+      "prism": 39.0894
+    },
+    "bridge": {
+      "start_ms": 122714,
+      "end_ms": 136984,
+      "notes": 372,
+      "ln_count": 216,
+      "ln_dan": 9.8,
+      "prism_ln": 36.1516,
+      "prism": 37.6964
+    }
+  },
+  "eight_bar_windows": 130,
+  "peaks": {
+    "ln_dan": [
+      {
+        "start_ms": 91579,
+        "end_ms": 101957,
+        "notes": 347,
+        "ln_count": 303,
+        "ln_dan": 11.2,
+        "prism_ln": 37.887,
+        "prism": 40.3731
+      },
+      {
+        "start_ms": 90282,
+        "end_ms": 100660,
+        "notes": 325,
+        "ln_count": 277,
+        "ln_dan": 11.0,
+        "prism_ln": 37.5156,
+        "prism": 39.7121
+      }
+    ],
+    "prism_ln": [
+      {
+        "start_ms": 91579,
+        "end_ms": 101957,
+        "notes": 347,
+        "ln_count": 303,
+        "ln_dan": 11.2,
+        "prism_ln": 37.887,
+        "prism": 40.3731
+      },
+      {
+        "start_ms": 159038,
+        "end_ms": 169417,
+        "notes": 310,
+        "ln_count": 271,
+        "ln_dan": 10.6,
+        "prism_ln": 37.7927,
+        "prism": 40.0042
+      }
+    ],
+    "prism": [
+      {
+        "start_ms": 91579,
+        "end_ms": 101957,
+        "notes": 347,
+        "ln_count": 303,
+        "ln_dan": 11.2,
+        "prism_ln": 37.887,
+        "prism": 40.3731
+      },
+      {
+        "start_ms": 159038,
+        "end_ms": 169417,
+        "notes": 310,
+        "ln_count": 271,
+        "ln_dan": 10.6,
+        "prism_ln": 37.7927,
+        "prism": 40.0042
+      }
+    ]
+  }
+}

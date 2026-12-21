@@ -1,6 +1,51 @@
 # osu7k_Generator
 
-7K の LN 譜面を作り、試遊の感想を区間ごとに蓄積する。初回は手作業で曲ごとの譜面を設計した。Transformer の学習はまだ行っていない。
+7K の LN 譜面を作り、試遊の感想を区間ごとに蓄積する。現在は2曲・14譜面を手作業で設計し、生成コードと検査結果を保存している。Transformer の学習はまだ行っていない。
+
+**[ここまでの総括と次曲の作譜方針](analysis/Progress.md)**　｜　[区間別の試遊記録](analysis/feedback.csv)　｜　[7K Review の使い方](tools/review/README.md)
+
+## 譜面を再生して指摘を残す
+
+[7K Review.cmd](7K%20Review.cmd) をダブルクリック。波形のドラッグか I / O で区間を選び、コメントを保存する。試遊記録は `data/reviews/<譜面MD5>.json` に残る。[操作と設定](tools/review/README.md)
+
+波形下のグラフでは小節ごとのPRISM LN負荷・総合負荷と、その小節から8小節のLN段位を比較できる。「小節一覧」から難易度順に並べ、気になる小節を選んでループ再生できる。
+
+## 最新の譜面
+
+[「きれいな譜面」全9譜面の試聴記録・配置例・旧稿との比較](analysis/Clean-7K.md)
+
+|曲|譜面ファイル|7K Review|全曲LN段位|
+|---|---|---|---|
+|Nautical Star|[Parallax](songs/La%20priere%20-%20Nautical%20Star%20%28Codex%29%20%5BParallax%5D.osu)|[冒頭のシンセ](http://127.0.0.1:17809/?map=75faf08af88e686da5afebb4a3c36567&t=9)|12.0|
+|Predatory|[Pursuit](songs/Aitsuki%20Nakuru%20-%20Predatory%20%28Codex%29%20%5BPursuit%5D.osu)|[電子音の刻み](http://127.0.0.1:17809/?map=e62cb9e09d1b15689341cda79c7ef45b&t=12)|12.0|
+
+音源とOSZはローカル限定。手元の `Nautical Star.mp3` と `Predatory.mp3` を `songs` に置く。上の再生リンクは7K Reviewの起動中に使える。両曲のOSZは `python charts/clean_mix.py` で再出力し、`python charts/check_clean_mix.py` で検査できる。再出力すると同名の譜面とOSZを上書きする。
+
+## 2曲目　Predatory [Recoil]
+
+第4稿 **Recoil** を試遊後の基準版として採用。[4稿・20件のレビューの総括](analysis/Predatory-summary.md) と [区間別の試遊記録](analysis/feedback.csv) を次の作譜に使う。
+
+[第4稿の音源入り OSZ](Predatory%207K%20-%20Recoil.osz)　｜　[1:49の修正記録](analysis/Recoil.md)　｜　[スコア](charts/recoil.py)　｜　[評価値](analysis/predatory-v4.json)
+
+185 BPM、LN 12.0。再出力は `python charts/recoil.py`、検査は `python charts/check_recoil.py`。
+
+### 第3稿 [Overtone]
+
+[第3稿の音源入り OSZ](Predatory%207K%20-%20Overtone.osz)　｜　[7件の指摘と修正結果](analysis/Overtone.md)　｜　[スコア](charts/overtone.py)　｜　[評価値](analysis/predatory-v3.json)
+
+185 BPM、LN 12.0。再出力は `python charts/overtone.py`、検査は `python charts/check_overtone.py`。
+
+### 第2稿 [Refraction]
+
+[第2稿の音源入り OSZ](Predatory%207K%20-%20Refraction.osz)　｜　[12件の指摘と修正結果](analysis/Refraction.md)　｜　[スコア](charts/refraction.py)　｜　[評価値](analysis/predatory-v2.json)
+
+185 BPM、LN 12.0。再出力は `python charts/refraction.py`、比較検査は `python charts/check_refraction.py`。初稿と別の難易度として保存している。
+
+### 初稿 [Afterimage]
+
+[音源入り OSZ](Predatory%207K%20-%20Afterimage.osz)　｜　[試遊用初稿の作譜記録](analysis/Predatory.md)　｜　[スコア](charts/predatory.py)　｜　[評価値](analysis/predatory-v1.json)
+
+185 BPM、LN 12.0。再出力は `python charts/predatory.py`、検査は `python charts/check_predatory.py`。
 
 ## 1曲目のまとめ
 
