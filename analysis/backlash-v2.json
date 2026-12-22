@@ -1,0 +1,203 @@
+{
+  "full": {
+    "status": "ok",
+    "file_md5": "ca65a15408a6367774c986fc9133cd38",
+    "artist": "lapix feat. Aitsuki Nakuru",
+    "title": "Kill Them All",
+    "creator": "Codex",
+    "version": "Backlash",
+    "od": 2.5,
+    "note_count": 3872,
+    "ln_count": 2568,
+    "ln_ratio": 0.6632,
+    "length_s": 159.872,
+    "nps_avg": 24.2194,
+    "nps_peak_1s": 43,
+    "ln_per_s_avg": 16.0629,
+    "ln_per_s_peak_1s": 32,
+    "releases_peak_1s": 32,
+    "actions_peak_1s": 71,
+    "ln_ms_min": 72.0,
+    "ln_ms_p10": 73.0,
+    "ln_ms_median": 109.0,
+    "ln_ms_p90": 291.0,
+    "ln_ms_max": 2184.0,
+    "ln_ms_mean": 169.3162,
+    "hold_concurrency_max": 7,
+    "hold_concurrency_avg": 2.856,
+    "hold_time_share_ge2": 0.8601,
+    "hold_time_share_ge3": 0.5692,
+    "hold_time_share_ge4": 0.2941,
+    "release_while_holding_share": 0.8727,
+    "release_head_sync_share": 0.4019,
+    "release_head_near_share": 0.5818,
+    "release_release_sync_share": 0.4178,
+    "head_during_hold_share": 0.8174,
+    "same_column_regrip_ms_median": 73.0,
+    "ln_dan": 12.0,
+    "ln_dan_label": "Azimuth Dan Mid",
+    "ln_dan_genres": [
+      "General"
+    ],
+    "ln_dan_reference": false,
+    "regular_dan": 11.8,
+    "regular_dan_label": "Azimuth Dan Mid/Low",
+    "primary_family": "ln",
+    "eligible": true,
+    "vibro": false,
+    "prism_overall": 38.57873211440593,
+    "prism_ln_overall": 37.1032692072736
+  },
+  "clearance_ms": 48,
+  "review_bars": 129,
+  "play": {
+    "rows": 1722,
+    "held_rows": 1478,
+    "active_peak": 7,
+    "locked147_rows": 32,
+    "min_free": 0,
+    "longest_eighth": 5
+  },
+  "comparison": {
+    "triplets": {
+      "start_ms": 38364,
+      "end_ms": 42441,
+      "venom": {
+        "notes": 116,
+        "holds": 65,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 26.07,
+        "dan": 4.8
+      },
+      "backlash": {
+        "notes": 134,
+        "holds": 55,
+        "pairs": 43,
+        "shields": 34,
+        "prism_ln": 36.75,
+        "dan": 7.6
+      }
+    },
+    "drive": {
+      "start_ms": 77975,
+      "end_ms": 80305,
+      "venom": {
+        "notes": 77,
+        "holds": 40,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 29.65,
+        "dan": 3.0
+      },
+      "backlash": {
+        "notes": 96,
+        "holds": 54,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 35.44,
+        "dan": 4.8
+      }
+    },
+    "brake": {
+      "start_ms": 80305,
+      "end_ms": 89041,
+      "venom": {
+        "notes": 52,
+        "holds": 48,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 11.27,
+        "dan": 2.5
+      },
+      "backlash": {
+        "notes": 144,
+        "holds": 81,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 24.37,
+        "dan": 5.4
+      }
+    },
+    "rap": {
+      "start_ms": 92733,
+      "end_ms": 113041,
+      "venom": {
+        "notes": 421,
+        "holds": 247,
+        "pairs": 20,
+        "shields": 8,
+        "prism_ln": 28.67,
+        "dan": 7.6
+      },
+      "backlash": {
+        "notes": 510,
+        "holds": 252,
+        "pairs": 172,
+        "shields": 118,
+        "prism_ln": 35.5,
+        "dan": 10.0
+      }
+    },
+    "first": {
+      "start_ms": 47684,
+      "end_ms": 75645,
+      "venom": {
+        "notes": 848,
+        "holds": 635,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 37.11,
+        "dan": 11.8
+      },
+      "backlash": {
+        "notes": 848,
+        "holds": 635,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 37.11,
+        "dan": 11.8
+      }
+    },
+    "final": {
+      "start_ms": 127022,
+      "end_ms": 154983,
+      "venom": {
+        "notes": 850,
+        "holds": 667,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 39.25,
+        "dan": 12.2
+      },
+      "backlash": {
+        "notes": 828,
+        "holds": 617,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 37.93,
+        "dan": 12.0
+      }
+    },
+    "stairs": {
+      "start_ms": 147992,
+      "end_ms": 152361,
+      "venom": {
+        "notes": 121,
+        "holds": 94,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 38.34,
+        "dan": 6.0
+      },
+      "backlash": {
+        "notes": 104,
+        "holds": 65,
+        "pairs": 0,
+        "shields": 0,
+        "prism_ln": 29.89,
+        "dan": 4.8
+      }
+    }
+  }
+}

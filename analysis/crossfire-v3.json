@@ -1,0 +1,104 @@
+{
+  "full": {
+    "status": "ok",
+    "file_md5": "ae196b462ba83a949ec8f119a06e0235",
+    "artist": "lapix feat. Aitsuki Nakuru",
+    "title": "Kill Them All",
+    "creator": "Codex",
+    "version": "Crossfire",
+    "od": 2.5,
+    "note_count": 3872,
+    "ln_count": 2568,
+    "ln_ratio": 0.6632,
+    "length_s": 159.872,
+    "nps_avg": 24.2194,
+    "nps_peak_1s": 43,
+    "ln_per_s_avg": 16.0629,
+    "ln_per_s_peak_1s": 32,
+    "releases_peak_1s": 32,
+    "actions_peak_1s": 71,
+    "ln_ms_min": 72.0,
+    "ln_ms_p10": 73.0,
+    "ln_ms_median": 109.0,
+    "ln_ms_p90": 291.0,
+    "ln_ms_max": 2184.0,
+    "ln_ms_mean": 169.3162,
+    "hold_concurrency_max": 7,
+    "hold_concurrency_avg": 2.856,
+    "hold_time_share_ge2": 0.8601,
+    "hold_time_share_ge3": 0.5692,
+    "hold_time_share_ge4": 0.2941,
+    "release_while_holding_share": 0.8727,
+    "release_head_sync_share": 0.4019,
+    "release_head_near_share": 0.5818,
+    "release_release_sync_share": 0.4178,
+    "head_during_hold_share": 0.8174,
+    "same_column_regrip_ms_median": 73.0,
+    "ln_dan": 12.2,
+    "ln_dan_label": "Azimuth Dan Mid/High",
+    "ln_dan_genres": [
+      "General"
+    ],
+    "ln_dan_reference": false,
+    "regular_dan": 12.0,
+    "regular_dan_label": "Azimuth Dan Mid",
+    "primary_family": "ln",
+    "eligible": true,
+    "vibro": false,
+    "prism_overall": 38.48844284724254,
+    "prism_ln_overall": 36.90925660228157
+  },
+  "moved_notes": 268,
+  "min_clearance_ms": 48.0,
+  "review_bars": 129,
+  "comparison": {
+    "triplets": {
+      "before": {
+        "left": 16,
+        "right": 19,
+        "center": 8,
+        "shields": 34,
+        "adjacent_move": 14,
+        "same_hand_move": 9,
+        "multi": 2,
+        "unsplit": 1,
+        "pairs": 43
+      },
+      "after": {
+        "left": 22,
+        "right": 21,
+        "center": 0,
+        "shields": 34,
+        "adjacent_move": 0,
+        "same_hand_move": 0,
+        "multi": 3,
+        "unsplit": 0,
+        "pairs": 43
+      }
+    },
+    "rap": {
+      "before": {
+        "left": 81,
+        "right": 63,
+        "center": 28,
+        "shields": 118,
+        "adjacent_move": 41,
+        "same_hand_move": 45,
+        "multi": 5,
+        "unsplit": 0,
+        "pairs": 172
+      },
+      "after": {
+        "left": 87,
+        "right": 85,
+        "center": 0,
+        "shields": 118,
+        "adjacent_move": 0,
+        "same_hand_move": 0,
+        "multi": 6,
+        "unsplit": 0,
+        "pairs": 172
+      }
+    }
+  }
+}

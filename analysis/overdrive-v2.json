@@ -1,0 +1,95 @@
+{
+  "full": {
+    "status": "ok",
+    "file_md5": "b3a14ed39bc74ef83159661fd064e469",
+    "artist": "itaojirou",
+    "title": "Zi Qiang Hao",
+    "creator": "Codex",
+    "version": "Overdrive",
+    "od": 2.5,
+    "note_count": 2719,
+    "ln_count": 1493,
+    "ln_ratio": 0.5491,
+    "length_s": 120.0,
+    "nps_avg": 22.6583,
+    "nps_peak_1s": 37,
+    "ln_per_s_avg": 12.4417,
+    "ln_per_s_peak_1s": 25,
+    "releases_peak_1s": 25,
+    "actions_peak_1s": 52,
+    "ln_ms_min": 78.0,
+    "ln_ms_p10": 78.0,
+    "ln_ms_median": 118.0,
+    "ln_ms_p90": 313.0,
+    "ln_ms_max": 1875.0,
+    "ln_ms_mean": 188.4541,
+    "hold_concurrency_max": 6,
+    "hold_concurrency_avg": 2.4586,
+    "hold_time_share_ge2": 0.7958,
+    "hold_time_share_ge3": 0.4556,
+    "hold_time_share_ge4": 0.1609,
+    "release_while_holding_share": 0.8225,
+    "release_head_sync_share": 0.5425,
+    "release_head_near_share": 0.438,
+    "release_release_sync_share": 0.2994,
+    "head_during_hold_share": 0.7716,
+    "same_column_regrip_ms_median": 117.0,
+    "ln_dan": 10.0,
+    "ln_dan_label": "10th Dan Mid",
+    "ln_dan_genres": [
+      "General",
+      "Tech"
+    ],
+    "ln_dan_reference": false,
+    "regular_dan": 9.8,
+    "regular_dan_label": "10th Dan Mid/Low",
+    "primary_family": "ln",
+    "eligible": true,
+    "vibro": false,
+    "prism_overall": 33.4126849624482,
+    "prism_ln_overall": 31.90822603415042
+  },
+  "min_clearance_ms": 52.0,
+  "changes": [
+    {
+      "start_ms": 79867,
+      "end_ms": 81496,
+      "added_ms": [
+        80195.0,
+        80273.0,
+        80508.0,
+        80586.0,
+        80820.0,
+        80898.0
+      ],
+      "removed_ms": [
+        80078.0,
+        80391.0,
+        80703.0,
+        80977.0,
+        81016.0,
+        81055.0
+      ]
+    },
+    {
+      "start_ms": 118787,
+      "end_ms": 121347,
+      "added_ms": [
+        118945.0,
+        119023.0,
+        119258.0,
+        119336.0,
+        119570.0,
+        119648.0,
+        119883.0,
+        119961.0
+      ],
+      "removed_ms": [
+        118828.0,
+        119141.0,
+        119453.0,
+        119766.0
+      ]
+    }
+  ]
+}

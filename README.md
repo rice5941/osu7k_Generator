@@ -1,6 +1,8 @@
 # osu7k_Generator
 
-7K の LN 譜面を作り、試遊の感想を区間ごとに蓄積する。現在は2曲・14譜面を手作業で設計し、生成コードと検査結果を保存している。Transformer の学習はまだ行っていない。
+7K の LN 譜面を作り、試遊の感想を区間ごとに蓄積する。現在は4曲・20譜面の生成コードと検査結果を保存している。Transformer の学習はまだ行っていない。
+
+**作譜方針**　段位は作り始める際の目安とし、完成時の推定値をそのまま記録する。区間の指摘にはその場所で対応し、段位を合わせるために他の箇所の密度や拘束を変えない。
 
 **[ここまでの総括と次曲の作譜方針](analysis/Progress.md)**　｜　[区間別の試遊記録](analysis/feedback.csv)　｜　[7K Review の使い方](tools/review/README.md)
 
@@ -16,10 +18,20 @@
 
 |曲|譜面ファイル|7K Review|全曲LN段位|
 |---|---|---|---|
+|Zi Qiang Hao|[Overdrive](songs/itaojirou%20-%20Zi%20Qiang%20Hao%20%28Codex%29%20%5BOverdrive%5D.osu)|[冒頭から](http://127.0.0.1:17809/?map=b3a14ed39bc74ef83159661fd064e469)|10.0|
+|キルゼムオール|[Ricochet](songs/lapix%20feat.%20Aitsuki%20Nakuru%20-%20Kill%20Them%20All%20%28Codex%29%20%5BRicochet%5D.osu)|[冒頭から](http://127.0.0.1:17809/?map=ca940be9ea6bac97ac9fc7cd3cd41bec)|12.0|
 |Nautical Star|[Parallax](songs/La%20priere%20-%20Nautical%20Star%20%28Codex%29%20%5BParallax%5D.osu)|[冒頭のシンセ](http://127.0.0.1:17809/?map=75faf08af88e686da5afebb4a3c36567&t=9)|12.0|
 |Predatory|[Pursuit](songs/Aitsuki%20Nakuru%20-%20Predatory%20%28Codex%29%20%5BPursuit%5D.osu)|[電子音の刻み](http://127.0.0.1:17809/?map=e62cb9e09d1b15689341cda79c7ef45b&t=12)|12.0|
 
-音源とOSZはローカル限定。手元の `Nautical Star.mp3` と `Predatory.mp3` を `songs` に置く。上の再生リンクは7K Reviewの起動中に使える。両曲のOSZは `python charts/clean_mix.py` で再出力し、`python charts/check_clean_mix.py` で検査できる。再出力すると同名の譜面とOSZを上書きする。
+音源とOSZはローカル限定。手元の `VHplQ2hpYW5n_tze-chiang.ogg`、`キルゼムオール.mp3`、`Nautical Star.mp3`、`Predatory.mp3` を `songs` に置く。上の再生リンクは7K Reviewの起動中に使える。再出力すると同名の譜面とOSZを上書きする。
+
+- Zi Qiang Hao 完成版の Overdrive は `python charts/overdrive.py` で再出力し、`python charts/check_overdrive.py` で検査する。[第2稿のドラムロール](analysis/Limited-Express.md#第2稿-overdrive)
+- Limited Express は `python charts/express.py` で再出力し、`python charts/check_express.py` で検査する。[初稿の旋律と声ネタの配置](analysis/Limited-Express.md)
+- Ricochet は `python charts/ricochet.py` で再出力し、`python charts/check_ricochet.py` で検査する。[第4稿の和音と連打の変化](analysis/Ricochet.md)
+- Crossfire は `python charts/crossfire.py` で再出力し、`python charts/check_crossfire.py` で検査する。[第3稿の連打と等速表示](analysis/Crossfire.md)
+- Backlash は `python charts/backlash.py` で再出力し、`python charts/check_backlash.py` で検査する。[18件の指摘と第2稿](analysis/Backlash.md)
+- Venom は `python charts/venom.py` で再出力し、`python charts/check_venom.py` で検査する。[初稿の聴きどころと検査記録](analysis/Venom.md)
+- Parallax と Pursuit は `python charts/clean_mix.py` で再出力し、`python charts/check_clean_mix.py` で検査する。
 
 ## 2曲目　Predatory [Recoil]
 

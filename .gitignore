@@ -3,6 +3,7 @@
 data/
 __pycache__/
 *.mp3
+*.ogg
 *.osz
 bin/
 obj/
