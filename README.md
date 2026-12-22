@@ -4,7 +4,7 @@
 
 **作譜方針**　段位は作り始める際の目安とし、完成時の推定値をそのまま記録する。区間の指摘にはその場所で対応し、段位を合わせるために他の箇所の密度や拘束を変えない。
 
-**[ここまでの総括と次曲の作譜方針](analysis/Progress.md)**　｜　[区間別の試遊記録](analysis/feedback.csv)　｜　[7K Review の使い方](tools/review/README.md)
+**[4曲・20譜面の総括と次曲の作譜方針](analysis/Progress.md)**　｜　[区間別の試遊記録](analysis/feedback.csv)　｜　[7K Review の使い方](tools/review/README.md)
 
 ## 譜面を再生して指摘を残す
 
@@ -13,6 +13,8 @@
 波形下のグラフでは小節ごとのPRISM LN負荷・総合負荷と、その小節から8小節のLN段位を比較できる。「小節一覧」から難易度順に並べ、気になる小節を選んでループ再生できる。
 
 ## 最新の譜面
+
+完成版は **キルゼムオール [Ricochet]** と **Zi Qiang Hao [Overdrive]**。初稿からの比較は[キルゼムオール全4稿](analysis/Ricochet.md)と[Zi Qiang Hao 全2稿](analysis/Limited-Express.md)にまとめた。
 
 [「きれいな譜面」全9譜面の試聴記録・配置例・旧稿との比較](analysis/Clean-7K.md)
 
@@ -27,7 +29,7 @@
 
 - Zi Qiang Hao 完成版の Overdrive は `python charts/overdrive.py` で再出力し、`python charts/check_overdrive.py` で検査する。[第2稿のドラムロール](analysis/Limited-Express.md#第2稿-overdrive)
 - Limited Express は `python charts/express.py` で再出力し、`python charts/check_express.py` で検査する。[初稿の旋律と声ネタの配置](analysis/Limited-Express.md)
-- Ricochet は `python charts/ricochet.py` で再出力し、`python charts/check_ricochet.py` で検査する。[第4稿の和音と連打の変化](analysis/Ricochet.md)
+- キルゼムオール完成版の Ricochet は `python charts/ricochet.py` で再出力し、`python charts/check_ricochet.py` で検査する。[完成版の和音と連打の変化](analysis/Ricochet.md)
 - Crossfire は `python charts/crossfire.py` で再出力し、`python charts/check_crossfire.py` で検査する。[第3稿の連打と等速表示](analysis/Crossfire.md)
 - Backlash は `python charts/backlash.py` で再出力し、`python charts/check_backlash.py` で検査する。[18件の指摘と第2稿](analysis/Backlash.md)
 - Venom は `python charts/venom.py` で再出力し、`python charts/check_venom.py` で検査する。[初稿の聴きどころと検査記録](analysis/Venom.md)
@@ -124,7 +126,7 @@ LN 12.0。3:06 からの歌を3連主体で組み、3回のサビで押し替え
 
 ## 第1作　La prière / Nautical Star
 
-[Guiding Light の音源入り OSZ](Nautical%20Star%207K.osz) を osu! で開く。7K、182 BPM、OD 2.5、NakuruTool 推定 LN 12.0。音源とパッケージはローカル限定で Git の追跡対象外。
+[Guiding Light の譜面](songs/La%20priere%20-%20Nautical%20Star%20%28Codex%29%20%5BGuiding%20Light%5D.osu) は7K、182 BPM、OD 2.5、NakuruTool 推定 LN 12.0。osu! で遊ぶ場合は、手元で書き出した `Nautical Star 7K.osz` を開く。音源とパッケージはローカル限定で Git の追跡対象外。
 
 - [コレクション分析、配置の意図、比較したい区間](analysis/LN_learning.md)
 - [評価値](analysis/nautical-v1.json) と [試遊メモ用 CSV](analysis/feedback.csv)
